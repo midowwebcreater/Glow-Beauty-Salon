@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Glow Beauty Salon</title>
+
+<link rel="icon" href="favicon.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+}
+
+header img{
+height:40px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+.hero{
+height:90vh;
+background:url("banner.jpg") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.btn{
+background:#ff4da6;
+padding:12px 25px;
+margin-top:20px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+section{
+padding:80px 60px;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1a1a1a;
+padding:30px;
+border-radius:10px;
+text-align:center;
+}
+
+.price{
+color:#ff4da6;
+font-size:25px;
+margin-top:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.form{
+max-width:500px;
+margin:auto;
+background:#1a1a1a;
+padding:30px;
+border-radius:10px;
+}
+
+.form input,
+.form textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+}
+
+.form button{
+background:#ff4da6;
+padding:12px;
+border:none;
+width:100%;
+color:white;
+font-weight:bold;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:14px 20px;
+color:white;
+border-radius:50px;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png">
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Book</a>
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h1>Glow Beauty Salon</h1>
+
+<p>Professional hair, beauty and spa services.</p>
+
+<a class="btn" href="#contact">Book Appointment</a>
+
+</div>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Hair Styling</h3>
+
+<p class="price">₹799</p>
+
+<p>Professional haircut and styling.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Facial Treatment</h3>
+
+<p class="price">₹999</p>
+
+<p>Skin care and glow facial treatment.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Bridal Makeup</h3>
+
+<p class="price">₹4999</p>
+
+<p>Complete bridal beauty package.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title">Salon Gallery</h2>
+
+<div class="grid gallery">
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+
+<img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f">
+
+<img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Book Appointment</h2>
+
+<div class="form">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="text" placeholder="Phone">
+
+<textarea placeholder="Service booking details"></textarea>
+
+<button type="submit">Book Now</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Glow Beauty Salon</p>
+
+<p>Email: info@glowsalon.com</p>
+
+<p>Phone: +91 8793727113</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918793727113">WhatsApp</a>
+
+</body>
+</html>
